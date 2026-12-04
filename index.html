@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Coscia Julián</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <!-- Barra superior visible principalmente en celulares -->
+  <header class="topbar-movil">
+    <span class="marca-movil">Coscia Julián</span>
+    <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu-lateral">
+      Menú
+    </button>
+  </header>
+
+  <!-- Menú lateral (fijo/visible en escritorio, desplegable en celular) -->
+  <aside id="menu-lateral" class="menu-lateral" aria-label="Navegación principal">
+    <div class="menu-cabecera">
+      <p class="menu-nombre">Coscia Julián</p>
+      <p class="menu-rol">Software &amp; Soluciones IT</p>
+    </div>
+
+    <nav>
+      <ul class="menu-lista">
+        <li>
+          <a href="#bienvenida">Bienvenida</a>
+        </li>
+        <li>
+          <a href="#proyectos">Proyectos</a>
+          <ul class="menu-sublista">
+            <li><a href="#proyectos-video">Con video</a></li>
+            <li><a href="#proyectos-galeria">Con imágenes</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#emprendimiento">Soluciones IT</a>
+          <ul class="menu-sublista">
+            <li><a href="#servicio-info">El servicio</a></li>
+            <li><a href="#trabajos-realizados">Trabajos</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#habilidades-contacto">Habilidades y Contacto</a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Contenido principal -->
+  <main class="contenido-principal">
+
+    <!-- 1. Bienvenida e historia -->
+    <section id="bienvenida" class="seccion bienvenida">
+      <div class="bienvenida-presentacion">
+        <img src="assets/img/perfil.jpg" alt="img missing" class="foto-perfil" />
+        <div class="bienvenida-texto">
+          <h1>Hola, soy Julián</h1>
+          <p class="subtitulo-perfil">Estudiante de Licenciatura en Ciencias de la Computación · Desarrollo de Software · Soluciones Informáticas</p>
+          <p>
+            Acá va un párrafo breve de presentación: qué te motiva, cómo encarás los problemas
+            técnicos y qué es lo que te gustaría aportar en un equipo.
+          </p>
+          <div class="acciones-rapidas">
+            <a href="#proyectos" class="boton boton-primario">Ver proyectos</a>
+            <a href="#habilidades-contacto" class="boton boton-secundario">Contacto</a>
+          </div>
+        </div>
+      </div>
+
+      <article class="historia-bloque">
+        <h2>Mi historia y enfoque</h2>
+        <p>
+          Acá contás tu recorrido con más detalle de lo que entra en un CV de una hoja: tu etapa
+          universitaria, lo que aprendiste construyendo proyectos y cómo la experiencia diaria
+          resolviendo fallas reales te dio criterio práctico.
+        </p>
+      </article>
+    </section>
+
+    <!-- 2. Proyectos -->
+    <section id="proyectos" class="seccion proyectos">
+      <header class="encabezado-seccion">
+        <h2>Proyectos</h2>
+        <p>Desarrollos personales y universitarios con enfoque práctico.</p>
+      </header>
+
+      <!-- Subsección A: Proyectos con video en YouTube -->
+      <div id="proyectos-video" class="subseccion">
+        <h3>Proyectos con video</h3>
+
+        <div class="grilla-proyectos-video">
+          <!-- Bloque independiente de proyecto con video (copiar/pegar para sumar otro) -->
+          <article class="tarjeta-proyecto tarjeta-video">
+            <a
+              href="https://www.youtube.com/watch?v=SNrofPG37_g"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="miniatura-video"
+              aria-label="Ver demostración en YouTube de Nombre del Proyecto"
+            >
+              <img
+                src="assets/img/proyectos/proyecto-video-1/miniatura.jpg"
+                alt="Miniatura del video de Nombre del Proyecto"
+              />
+              <span class="badge-play">▶ Ver en YouTube</span>
+            </a>
+
+            <div class="contenido-proyecto">
+              <h4>M2 Blocks</h4>
+              <p>
+                Merge 2 blocks: Explicación breve: qué problema resuelve, cómo está organizado y qué aprendiste
+                al implementarlo.
+              </p>
+
+              <ul class="etiquetas-tech">
+                <li>Lenguaje / Tech 1</li>
+                <li>Lenguaje / Tech 2</li>
+                <li>Herramienta</li>
+              </ul>
+
+              <div class="enlaces-proyecto">
+                <a
+                  href="https://www.youtube.com/watch?v=SNrofPG37_g"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link-accion"
+                >
+                  Video en YouTube
+                </a>
+                <a
+                  href="https://github.com/JulianCoscia/M2Blocks"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link-accion"
+                >
+                  Repositorio GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Subsección B: Proyectos con minigalería de imágenes -->
+      <div id="proyectos-galeria" class="subseccion">
+        <h3>Proyectos con galería de imágenes</h3>
+
+        <div class="grilla-proyectos-galeria">
+          <!-- Bloque independiente de proyecto con minigalería (3 o 4 imágenes) -->
+          <article class="tarjeta-proyecto tarjeta-galeria" data-galeria>
+            <div class="minigaleria">
+              <div class="minigaleria-visor">
+                <img
+                  src="assets/img/proyectos/proyecto-img-1/captura-1.jpg"
+                  alt="Captura 1 de Proyecto con Imágenes"
+                  class="minigaleria-imagen activa"
+                />
+                <img
+                  src="assets/img/proyectos/proyecto-img-1/captura-2.jpg"
+                  alt="Captura 2 de Proyecto con Imágenes"
+                  class="minigaleria-imagen"
+                />
+                <img
+                  src="assets/img/proyectos/proyecto-img-1/captura-3.jpg"
+                  alt="Captura 3 de Proyecto con Imágenes"
+                  class="minigaleria-imagen"
+                />
+              </div>
+
+              <div class="minigaleria-controles">
+                <button type="button" class="btn-galeria-prev" aria-label="Imagen anterior">
+                  ‹
+                </button>
+                <span class="minigaleria-indicador">1 / 3</span>
+                <button type="button" class="btn-galeria-next" aria-label="Imagen siguiente">
+                  ›
+                </button>
+              </div>
+            </div>
+
+            <div class="contenido-proyecto">
+              <h4>Proyecto con Imágenes</h4>
+              <p>
+                Resumen claro del proyecto, alcance y características principales sin saturar.
+              </p>
+
+              <ul class="etiquetas-tech">
+                <li>Tech A</li>
+                <li>Tech B</li>
+              </ul>
+
+              <div class="enlaces-proyecto">
+                <a
+                  href="https://github.com/TU_USUARIO/TU_REPO_2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link-accion"
+                >
+                  Repositorio GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Soluciones Informáticas (Emprendimiento) -->
+    <section id="emprendimiento" class="seccion emprendimiento">
+      <header class="encabezado-seccion">
+        <h2>Soluciones Informáticas</h2>
+        <p>Soporte, mantenimiento, armado y resolución práctica de problemas cotidianos.</p>
+      </header>
+
+      <div id="servicio-info" class="subseccion servicio-resumen">
+        <div class="servicio-texto">
+          <h3>El servicio</h3>
+          <p>
+            Contá cómo trabajás, qué tipo de equipos o necesidades atendés, tu enfoque prolijo y
+            cuidado de la información del cliente, y tu zona de alcance general.
+          </p>
+        </div>
+
+        <div class="redes-emprendimiento">
+          <h4>Redes y canales</h4>
+          <ul class="lista-redes">
+            <li>
+              <a href="https://www.instagram.com/jc.solucionesinformaticas/" target="_blank" rel="noopener noreferrer">
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/julian-coscia-745531259/" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="trabajos-realizados" class="subseccion">
+        <h3>Trabajos realizados</h3>
+
+        <div class="grilla-trabajos">
+          <!-- Bloque independiente de trabajo realizado -->
+          <article class="tarjeta-trabajo">
+            <img
+              src="assets/img/soluciones-it/trabajo-1.jpg"
+              alt="Descripción visual del trabajo realizado"
+              class="foto-trabajo"
+            />
+            <div class="contenido-trabajo">
+              <h4>Título del trabajo o intervención</h4>
+              <p>
+                Qué situación tenía el equipo o el usuario, qué diagnóstico hiciste y cómo quedó
+                funcionando.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Habilidades, Formación y Contacto -->
+    <section id="habilidades-contacto" class="seccion habilidades-contacto">
+      <header class="encabezado-seccion">
+        <h2>Habilidades, Formación y Contacto</h2>
+        <p>Resumen técnico y canales directos para conversaciones laborales.</p>
+      </header>
+
+      <div class="columnas-perfil">
+        <article class="bloque-info">
+          <h3>Habilidades técnicas</h3>
+          <div class="grupo-habilidades">
+            <h4>Lenguajes y desarrollo</h4>
+            <p>Completá con tus lenguajes, frameworks o herramientas principales.</p>
+          </div>
+          <div class="grupo-habilidades">
+            <h4>Sistemas, datos y herramientas</h4>
+            <p>Completá con sistemas operativos, bases de datos, control de versiones, etc.</p>
+          </div>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Formación e idiomas</h3>
+          <p><strong>Carrera / Estudios:</strong> Tu carrera universitaria y estado actual.</p>
+          <p><strong>Idiomas:</strong> Español (nativo) · Inglés B2.</p>
+        </article>
+      </div>
+
+      <div class="bloque-contacto">
+        <h3>Contacto</h3>
+        <p>
+          Zona de referencia: <strong>Tu ciudad / provincia</strong> · Disponible para propuestas
+          acordes a tu perfil.
+        </p>
+
+        <div class="acciones-contacto">
+          <button
+            type="button"
+            id="btn-copiar-correo"
+            class="boton boton-primario"
+            data-usuario="tu.correo"
+            data-dominio="ejemplo.com"
+          >
+            Copiar correo de contacto
+          </button>
+          <span id="estado-copiado" class="estado-copiado" aria-live="polite"></span>
+
+          <a
+            href="https://github.com/JulianCoscia"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="boton boton-secundario"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/julian-coscia-745531259/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="boton boton-secundario"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+      <button
+        type="button"
+        id="btn-subir"
+        class="btn-subir"
+        aria-label="Volver arriba"
+        title="Volver arriba"
+    >
+        ↑
+    </button>
+
+  <footer class="pie-pagina">
+    <p>© <span id="anio-actual">2026</span> Tu Nombre — Portfolio y CV</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
