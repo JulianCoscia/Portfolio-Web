@@ -440,11 +440,14 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
+    right: 0;
+    height: 54px;
     background-color: var(--azul-marino);
     color: var(--blanco);
-    padding: 0.85rem 1.25rem;
+    padding: 0 1.25rem;
     border-bottom: 2px solid var(--negro);
     z-index: 200;
   }
@@ -466,11 +469,18 @@ body {
 
   .menu-lateral {
     display: none;
-    position: static;
+    position: fixed;
+    top: 54px;
+    left: 0;
+    right: 0;
     width: 100%;
     height: auto;
+    max-height: calc(100vh - 54px);
+    overflow-y: auto;
     border-right: none;
     border-bottom: 2px solid var(--negro);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+    z-index: 190;
   }
 
   .menu-lateral.abierto {
@@ -480,6 +490,10 @@ body {
   .contenido-principal,
   .pie-pagina {
     margin-left: 0;
+  }
+
+  .contenido-principal {
+    padding-top: calc(54px + 1.75rem);
   }
 
   .bienvenida-presentacion,
