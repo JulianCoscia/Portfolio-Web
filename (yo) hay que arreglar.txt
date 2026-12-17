@@ -1,0 +1,9 @@
+problema con fotos que en diferentes resoluciones se ve pixeleadas, incluso lineas delgadas
+de pixeles se ven raros o deformados.
+
+agregar un visor de fotos si haces clic para ver en mas grande, que sea como las de drive
+Lo mismo para mi foto de perfil.
+
+agregar una barrita que permita esconder el menu lateral en PC
+
+Hacer que los tag y el link al repo esten en todas las tarjetas al mismo nivel
